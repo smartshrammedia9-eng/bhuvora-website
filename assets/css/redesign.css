@@ -181,6 +181,20 @@ nav.main a::after { left: 12px; right: 12px; height: 2px; }
 .card { border-color: var(--grey-d); }
 .card .bd { border-color: var(--yellow); }
 .imgframe::before { border-color: var(--yellow); }
+.owners-section { background: var(--background); }
+.owners-heading { max-width: 720px; margin-bottom: 38px; }
+.owners-heading h2 { margin: 0 0 14px; font-size: clamp(2.4rem,4.5vw,4.2rem); }
+.owners-heading .lead { max-width: 52ch; margin: 0; }
+.owners-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 24px; }
+.owner-card { overflow: hidden; background: var(--white); border: 1px solid var(--border); }
+.owner-photo { aspect-ratio: 4 / 3; overflow: hidden; background: var(--border); }
+.owner-photo img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.owner-card:first-child .owner-photo img { object-position: 76% center; }
+.owner-card:nth-child(2) .owner-photo img { object-position: 44% center; }
+.owner-copy { padding: 24px 26px 27px; }
+.owner-role { margin: 0 0 7px; color: var(--yellow-dark); font-size: .7rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+.owner-copy h3 { margin: 0 0 9px; font-size: 1.5rem; }
+.owner-copy > p:last-child { max-width: 47ch; margin: 0; color: var(--muted); line-height: 1.65; }
 .cta { background: linear-gradient(120deg,var(--navy-d),var(--navy-l)); }
 .cta::before { background: var(--yellow); }
 .ind { border-color: var(--grey-d); }
@@ -205,6 +219,8 @@ footer.site { background: var(--navy-d); }
   .feature-section::before { width: 28%; }
   .feature-list div:last-child { background: var(--yellow); border-left-color: rgba(0,48,64,.18); }
   .industry-grid { grid-template-columns: repeat(2,1fr); }
+  .owners-grid { gap: 16px; }
+  .owner-copy { padding: 20px; }
   .gallery-grid { grid-template-columns: 1fr 1fr; }
   .gallery-shot:first-child { grid-row: auto; min-height: 340px; }
   .gallery-shot { min-height: 260px; }
@@ -250,6 +266,9 @@ footer.site { background: var(--navy-d); }
   .feature-list div, .feature-list div + div { padding: 14px 0; border: 0; border-bottom: 1px solid rgba(255,255,255,.16); }
   .feature-list div:last-child { padding: 14px 16px; background: var(--yellow); border: 0; }
   .industry-grid { grid-template-columns: 1fr; }
+  .owners-grid { grid-template-columns: 1fr; gap: 16px; }
+  .owner-photo { aspect-ratio: 4 / 3; }
+  .owner-copy { padding: 20px 21px 23px; }
   .industry-tile { min-height: auto; padding: 22px; }
   .industry-tile h3 { margin-top: 12px; }
   .industry-foot, .closing-inner { align-items: flex-start; flex-direction: column; }
