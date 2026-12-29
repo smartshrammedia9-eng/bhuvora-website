@@ -195,8 +195,6 @@ nav.main a::after { left: 12px; right: 12px; height: 2px; }
 .owner-role { margin: 0 0 7px; color: var(--yellow-dark); font-size: .7rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
 .owner-copy h3 { margin: 0 0 9px; font-size: 1.5rem; }
 .owner-copy > p:last-child { max-width: 47ch; margin: 0; color: var(--muted); line-height: 1.65; }
-.directors-card .director-list { grid-template-columns: repeat(2,minmax(0,1fr)); column-gap: 18px; row-gap: 10px; }
-.directors-card .director-list p { align-content: start; }
 .cta { background: linear-gradient(120deg,var(--navy-d),var(--navy-l)); }
 .cta::before { background: var(--yellow); }
 .ind { border-color: var(--grey-d); }
@@ -271,7 +269,6 @@ footer.site { background: var(--navy-d); }
   .owners-grid { grid-template-columns: 1fr; gap: 16px; }
   .owner-photo { aspect-ratio: 4 / 3; }
   .owner-copy { padding: 20px 21px 23px; }
-  .directors-card .director-list { grid-template-columns: 1fr; }
   .industry-tile { min-height: auto; padding: 22px; }
   .industry-tile h3 { margin-top: 12px; }
   .industry-foot, .closing-inner { align-items: flex-start; flex-direction: column; }
