@@ -1,5 +1,5 @@
 # Gallery image sources
 
-- `mining-operations-open-pit.jpg` — “Open-pit mining,” by pixel2013 (Silvia & Frank). Original: 4,268 × 2,356 px. Public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). [Wikimedia Commons file page](https://commons.wikimedia.org/wiki/File:Open-pit-mining-1327116.jpg). Displayed with a responsive CSS crop.
-- `quality-checks-lab.jpg` — Analytical laboratory quality-control sample, U.S. Department of Energy. Original: 2,681 × 2,650 px. Public domain as a U.S. government work. [Wikimedia Commons file page](https://commons.wikimedia.org/wiki/File:FEMP31159_(28586310830).jpg). Displayed with a responsive CSS crop.
-- `aggregate-stockpile-conveyor.jpg` — “Conveyor and stockpile of aggregate,” photographed by Peter Craven. Original: 5,184 × 3,456 px. Licensed under [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). [Wikimedia Commons file page](https://commons.wikimedia.org/wiki/File:Conveyor_and_stockpile_of_aggregate_(7548492690).jpg). Displayed with a responsive CSS crop.
+- `mining-operations-open-pit.webp` — Worker examining rock at an open-pit mine. User-provided `ChatGPT-Image-19-mars-2026_-09_41_30-3.webp`.
+- `quality-checks-lab.webp` — Gloved hand lifting a sample jar. User-provided `389.webp`, 5,472 × 3,648 px.
+- `ready-for-supply.jpg` — Warehouse with stacked bulk bags and a yellow loader. User-provided JPEG.
