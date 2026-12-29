@@ -146,6 +146,7 @@ footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:9px}
 footer.site a{text-decoration:none}footer.site a:hover{color:var(--yellow)}
 footer .fl img{height:46px;margin-bottom:18px}
 .fbar{border-top:1px solid rgba(255,255,255,.1);padding:20px 0;font-size:.9rem}.fbar .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.fbar .wrap.footer-copyright-center{justify-content:center;text-align:center}
 .fab{position:fixed;right:20px;bottom:20px;z-index:90;display:grid;gap:10px}
 .fab a{width:54px;height:54px;background:var(--yellow);color:var(--navy);display:grid;place-items:center;box-shadow:0 8px 22px rgba(0,33,45,.3);transition:transform .25s,background .25s}.fab a:hover{background:var(--navy);color:#fff;transform:scale(1.08)}.fab .ico{width:26px;height:26px}
 /* reveal: only on scroll sections, subtle */
