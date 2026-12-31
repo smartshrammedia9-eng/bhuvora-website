@@ -10,7 +10,7 @@ addEventListener('scroll',function(){hd.classList.toggle('stuck',scrollY>10)},{p
 // active link
 var cur=location.pathname.split('/').pop()||'index.html';
 $$('nav.main a').forEach(function(a){var h=a.getAttribute('href');if(h===cur||(cur==='index.html'&&h==='./'))a.classList.add('active')});
-var prod=['bentonite.html','silica-sand.html','quartz.html','levigated-china-clay.html'];
+var prod=['bentonite.html','silica-sand.html','quartz.html'];
 if(prod.indexOf(cur)>-1){var p=$('nav.main a[href="products.html"]');p&&p.classList.add('active')}
 // reveal
 if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});$$('.rv').forEach(function(el){io.observe(el)})}else{$$('.rv').forEach(function(el){el.classList.add('in')})}
